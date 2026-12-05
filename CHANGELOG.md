@@ -1,3 +1,9 @@
+## [7.0.19](https://github.com/oclif/plugin-plugins/compare/7.0.18...7.0.19) (2026-12-05)
+
+### Bug Fixes
+
+- **deps:** bump cross-spawn from 6.0.6 to 6.0.10 ([#1435](https://github.com/oclif/plugin-plugins/issues/1435)) ([598f09b](https://github.com/oclif/plugin-plugins/commit/598f09b302c4e465f97e127d929fd8d7079850de))
+
 ## [7.0.18](https://github.com/oclif/plugin-plugins/compare/7.0.17...7.0.18) (2026-11-21)
 
 ### Bug Fixes
