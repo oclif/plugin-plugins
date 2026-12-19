@@ -41,7 +41,7 @@
     "lint-staged": "^15.5.2",
     "mocha": "^11",
     "oclif": "^4.24.0",
-    "prettier": "^3.10.2",
+    "prettier": "^3.10.3",
     "shx": "^0.4.0",
     "sinon": "^18",
     "ts-node": "^10.9.2",
