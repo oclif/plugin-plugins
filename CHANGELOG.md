@@ -1,3 +1,9 @@
+## [7.0.24](https://github.com/oclif/plugin-plugins/compare/7.0.23...7.0.24) (2026-12-24)
+
+### Bug Fixes
+
+- **deps:** bump postcss-selector-parser from 7.1.6 to 7.2.1 ([#1443](https://github.com/oclif/plugin-plugins/issues/1443)) ([c93e9b4](https://github.com/oclif/plugin-plugins/commit/c93e9b4a7187433a5d792d20282e27a0fb52973f))
+
 ## [7.0.23](https://github.com/oclif/plugin-plugins/compare/7.0.22...7.0.23) (2026-12-24)
 
 ### Bug Fixes
